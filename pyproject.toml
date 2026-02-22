@@ -1,0 +1,9 @@
+[project]
+name = "tf-diagram-generator"
+version = "0.1.0"
+description = "Generate AWS architecture diagrams from Terraform state files"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "diagrams>=0.25.1",
+]
